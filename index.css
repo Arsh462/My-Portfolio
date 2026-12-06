@@ -1,0 +1,532 @@
+:root {
+    --bg-primary: #9EAD74;       
+    --bg-secondary: #EBDFC7;    
+    --bg-tertiary: #F1EEE4;     
+
+    /* Accent colors */
+    --accent-primary: #D4BEA3;  
+    --accent-secondary: #E7C7CB; 
+    --accent-tertiary: #DB9BA8; 
+
+    /* Typography */
+    --text-primary: #414735;     
+    --text-secondary: #6F765C;   
+    --text-light: #F4F2E9;   
+
+    /* UI colors */
+    --border-primary: #C5C6A8;
+    --button-primary: #788B55;
+    --button-hover: #657746;
+    --button-text: #FFFFFF;
+
+    --shadow-primary: rgba(65, 71, 53, 0.12);
+}
+        
+/* font-family: "Roboto", sans-serif; */
+/* font-family: "Playwrite AU SA Guides", cursive; */
+        
+* {
+    font-family: "Manrope", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-primary);
+    margin: 0;
+    overflow-x: clip;
+}
+
+html{
+    scroll-behavior: smooth;
+    overflow-x: clip;
+}
+
+/* header css */
+nav{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    z-index: 100;
+    background-color: var(--bg-primary);
+    border-bottom: 5px solid white;
+}
+nav .name{
+    padding-left: 50px;
+    padding-top: 10px;
+    font-size: larger;
+    font-family: "Playwrite AU SA Guides", cursive;
+    font-weight: 700;
+    background-color: var(--bg-primary);
+}
+.nav-link{
+    color: var(--bg-tertiary);
+}
+nav a{
+    font-weight: 700;
+}
+.nav-item:hover{
+     background-color: var(--button-hover);
+}
+.nav-link:hover{
+    background-color: var(--button-hover);
+}
+
+/* home css */
+.home {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 3px solid white;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 0.235), rgba(0, 0, 0, 0.235)), url("Assests/1.png"), no-repeat;
+    background-size: cover;
+}
+
+.flower-element{
+    z-index: 2;
+    position: absolute;
+    width: 600px;
+    height: 400px;
+    left: 150px;
+    top: 150px;
+    animation: moveLily 5s linear infinite;
+}
+
+@keyframes moveLily{
+    0%{
+        left: 150px;
+        top: 150px;
+    }
+    50%{
+        left: 150px;
+        top: 75px;
+    }
+    100%{
+        left: 150px;
+        top: 150px;
+    }
+}
+
+.contents {
+    position: relative;
+    z-index: 1;
+    padding: 100px 50px;
+    margin-left: 55%;
+    color: var(--text-primary);
+}
+.contents h1{
+    padding-top: 30px;
+    color: var(--bg-tertiary);
+}
+
+.contents h2{
+    padding-top: 10px;
+    margin-left: -60PX;
+    color: var(--bg-tertiary);
+}
+
+.profile-pic{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: var(--bg-tertiary);
+
+}
+
+/* about css */
+.about{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 3px solid white;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 0.235), rgba(0, 0, 0, 0.235)), url("Assests/2.png"), no-repeat;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.about-content {
+    position: absolute;
+    margin-top: -20px;
+    left: 8%;
+    width: 50%;
+    z-index: 5;
+}
+
+.about-flower {
+    position: absolute;
+    /* z-index: 2; */
+    width: 800px;
+    height: 410px;
+    top: 30%;
+    left: 60%;
+
+    animation: moveAboutFlower linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0% 40%;
+}
+
+@keyframes moveAboutFlower {
+    from {
+        left: 60%;
+    }
+    to {
+        left: 30%;
+    }
+}
+
+.about-content{
+    color: var(--bg-tertiary);
+    z-index: 5;
+    width: 50%;
+    position: relative;
+    top: 30%;
+    left: 8%;
+    line-height: 1.5;
+    font-weight: 5000;
+}
+    
+
+/* education */
+.overall-education{
+    width: 65%;
+    height: 200px;
+    margin-top: 100px;
+}
+.overall-education .iconss{
+    font-size: 60px;
+    text-align: center;
+    padding: 10px;
+    padding-left: 0px;
+    margin-left: -10px;
+    border-right: 3px solid white;
+    border-radius: 20px;
+    color: rgba(106, 142, 35, 0.776);
+    background-color:  rgba(255, 255, 255, 0.753);
+    box-shadow: 3px 0 2px white; 
+}
+.educate1, .educate2{
+    position: relative;
+    /* left: 30%; */
+    width: 500px;
+    height: 100px;
+    text-align: left;
+    box-sizing: border-box;
+    line-height: 0.5;
+    border-radius: 20px;
+    color: var(--text-primary);
+    background-color: rgba(255, 250, 243, 0.88);
+    border: 3px solid var(--bg-tertiary);
+    box-shadow: 3px 3px 2px white;
+    margin-top: 100px;
+    
+}
+.educate1{
+    margin-left: 10%;
+    width: 150PX;
+}
+.educate2{
+    margin-left: 30px;
+    width: 300PX;
+}
+.edu-content{
+    padding-left: 20px;
+}
+
+/* Skills section */
+.skills {
+    height: 100vh;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 0.235), rgba(0, 0, 0, 0.235)), url("Assests/10.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-bottom: 3px solid white;
+}
+.skills::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+.skills .carousel{
+    position: relative;
+    /* top: 100px; */
+}
+
+.skills-caro {
+    width: 500px;
+    height: 400px;
+    margin-left: 50%;
+    
+}
+.skills button{
+    background-color: var(--bg-tertiary);
+}
+.skill-card {
+    margin: 10px;
+    padding: 20px;
+    height: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(241, 238, 228, 0.92);
+    color: var(--text-primary);
+    border: 2px solid var(--border-primary);
+    border-radius: 20px;
+    box-shadow: 3px 5px 12px var(--shadow-primary);
+
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.skill-card i {
+    font-size: 45px;
+    color: var(--button-hover);
+    margin-bottom: 10px;
+}
+
+.skills h2, .projectss h2{
+    text-align: center;
+    padding-top: 100px;
+    color: var(--bg-tertiary);
+    font-weight: 700;
+}
+.image-skills-parent{
+    position: relative;
+}
+.image-skills-child{
+    position: absolute;
+    height: 100vh;
+}
+
+.projectss{
+    height: 110vh;
+    border-bottom: 3px solid white;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 0.235), rgba(0, 0, 0, 0.235)), url(Assests/tulip.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.btn-icon{
+    background-color: var(--accent-primary);
+}
+.projectss .carousel{
+    position: relative;
+    width: 80%;
+    margin: auto;
+}
+
+.projectss .carousel-item{
+    width: 600px;
+    margin-bottom: 20px;
+}
+.item1 {
+    background: linear-gradient( rgba(0, 0, 0, 0.5),  rgba(0, 0, 0, 0.5)), url("Assests/Netflix_.png") center;
+    background-size: contain;
+    height: 400px;
+    width: 800px;
+    color: white;
+    text-align: left;
+    margin-left: 20px;
+    padding: 20px;
+    font-weight: 700;
+}
+.item1 h2{
+    color: white;
+    text-align: left;
+    margin-left: 20px;
+    padding: 20px;
+}
+.text{
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 100%;
+    height: 105%;
+}
+.text li, .text p, .text span, .text button{
+    margin-left: 30px;
+}
+.text span{
+    border: 3px solid black;
+    background-color: #F1EEE4;
+    box-shadow: 3px 3px 2px white;
+    padding: 5px;
+    color: black;
+}
+.text button{
+    margin-top: 15px;
+    background-color: #F1EEE4;
+    border: 3px solid black;
+    box-shadow: 3px 3px 2px white;
+    padding: 5px;
+    width: 30%;
+}
+.text a{
+    color: black;
+    text-decoration: none;
+}
+
+.item2 {
+    background: linear-gradient( rgba(0, 0, 0, 0.5),  rgba(0, 0, 0, 0.5)), url("Assests/prime_dashboard.png") center;
+    background-size: contain;
+    height: 400px;
+    width: 800px;
+    color: white;
+    text-align: left;
+    margin-left: 20px;
+    padding: 20px;
+    font-weight: 700;
+}
+.item2 h2{
+    color: white;
+    text-align: left;
+    margin-left: 20px;
+    padding: 20px;
+}
+
+.item3{
+    background: linear-gradient( rgba(0, 0, 0, 0.5),  rgba(0, 0, 0, 0.5)), url("Assests/cake_shop_project.png") center;
+    background-size: contain;
+    height: 400px;
+    width: 800px;
+    color: white;
+    text-align: left;
+    margin-left: 20px;
+    padding: 20px;
+    font-weight: 700;
+}
+.item3 h2{
+    color: white;
+    text-align: left;
+    margin-left: 20px;
+    padding: 20px;
+}
+
+
+
+/* Contact Section */
+.contacts {
+    min-height: 100vh;
+    padding: 60px 5%;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 0.235), rgba(0, 0, 0, 0.235)), url("Assests/white_lily_pink.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 3px solid white;
+}
+
+/* Section Heading */
+.contacts h1 {
+    color: white !important;
+    margin-left: 0 !important;
+    margin-bottom: 30px;
+}
+
+/* Both Cards */
+.education1,
+.contact-form {
+    width: 45%;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 250, 243, 0.88);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Left Contact Card */
+.education1 .d-flex {
+    gap: 20px;
+}
+
+.education1 .icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    background-color: var(--accent-primary);
+    color: white;
+    font-size: 20px;
+}
+
+.education1 .edu-content h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--text-primary);
+}
+
+.education1 .edu-content h4 {
+    font-size: 15px;
+    color: var(--text-secondary);
+}
+
+.education1 a {
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.education1 a:hover {
+    text-decoration: underline;
+}
+
+/* Right Form Card */
+.contact-form h3 {
+    margin-bottom: 30px;
+    color: var(--text-primary);
+}
+
+.contact-form .form-label {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.contact-form .form-control {
+    border: 1px solid var(--border-primary);
+    border-radius: 10px;
+    padding: 12px;
+    background-color: var(--bg-secondary);
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px rgba(112, 45, 59, 0.15);
+}
+
+.contact-form button {
+    padding: 10px 20px !important;
+    border: none !important;
+    border-radius: 10px;
+    background-color: var(--accent-primary) !important;
+    color: white !important;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    opacity: 0.9;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    .contacts > .d-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .education1,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contacts {
+        padding: 40px 5%;
+    }
+}
+
+footer{
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 0.235), rgba(0, 0, 0, 0.235));
+}
